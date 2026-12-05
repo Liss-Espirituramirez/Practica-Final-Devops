@@ -66,3 +66,4 @@ jobs:
         run: |
           curl --fail --silent --show-error \
             "${RENDER_DEPLOY_HOOK_URL}&imgURL=docker.io%2F${DOCKERHUB_USERNAME}%2Fpractica-devops%3A${IMAGE_TAG}"
+            
